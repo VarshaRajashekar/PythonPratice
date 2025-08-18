@@ -26,4 +26,3 @@ dict={'INDIA':'New Delhi',
 for dict, i  in dict.items():
     print(f"{dict}->{i}")
 
-
